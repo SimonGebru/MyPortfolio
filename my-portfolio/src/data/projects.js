@@ -3,6 +3,7 @@ import froglowImage from '../assets/froglow.png';
 import pulseOpsImage from '../assets/Pulseops.png';
 import budgifyImage from '../assets/budgify.png';
 import neuralWorkspaceImage from '../assets/naturelworkspace.png';
+import clockbaseImage from '../assets/clockbase.png';
 
 export const projects = [
   {
@@ -77,6 +78,50 @@ export const projects = [
     'Interactive Data Relationships',
   ],
   image: neuralWorkspaceImage,
+},
+{
+  id: 'clockbase',
+  title: 'Clockbase',
+  description:
+  'Built in response to requests from real businesses, Clockbase is a full-stack workforce management platform designed to simplify time tracking, employee scheduling, payroll preparation and financial reporting, with the goal of becoming a commercially available SaaS product.',
+  details:
+    'Unlike many of my previous projects, Clockbase was not created as a personal learning exercise or a hobby project. It originated from actual requests from businesses looking for a simpler and more comprehensive way to manage their workforce. Knowing that real businesses were waiting for the product fundamentally changed how I approached development, prioritization and technical decisions. What initially began as a digital time clock evolved into a comprehensive workforce management platform covering employee scheduling, absence management, time reporting, payroll preparation and financial reporting. \n\nOne of the biggest challenges was translating real business requirements into a reliable system. I developed a rule engine designed to handle configurable employment agreements, overtime, unsocial-hours compensation, sick pay, vacation and time balances. The system also supports approval workflows, correction periods, payroll exports, accounting records, budgeting and financial reporting. Rather than hardcoding employment rules, I designed the system around configurable and versioned agreements to accommodate different businesses and working conditions. \n\nSecurity and data integrity became central to the project. Clockbase uses a multi-tenant architecture with company-level data isolation, role-based and scoped permissions, session-based authentication, CSRF protection and registered time clock devices. I also implemented database transactions, concurrency controls and extensive automated regression testing covering authentication, authorization and business-critical workflows. The application is structured as a monorepo with a React frontend, an Express API, shared TypeScript contracts and a PostgreSQL database managed through Prisma. \n\nClockbase has been my most extensive full-stack project to date. Developing a product in response to genuine customer demand has challenged me to balance technical complexity, usability, security, maintainability and business requirements. The platform is currently being prepared for pilot testing with prospective customers, with production deployment and external payroll integration verification remaining.',
+
+  liveLink: '',
+  github: 'https://github.com/SimonGebru/clockbase',
+  technologies: [
+    'React',
+    'TypeScript',
+    'Vite',
+    'Tailwind CSS',
+    'shadcn/ui',
+    'React Router',
+    'Node.js',
+    'Express.js',
+    'PostgreSQL',
+    'Prisma',
+    'Docker',
+    'Docker Compose',
+    'Vitest',
+    'Supertest',
+    'React Testing Library',
+    'Zod',
+    'Argon2id',
+    'REST API',
+    'Monorepo Architecture',
+    'Multi-Tenant Architecture',
+    'Role-Based Access Control',
+    'Session-Based Authentication',
+    'CSRF Protection',
+    'Rate Limiting',
+    'Database Transactions',
+    'Concurrency Control',
+    'Rule Engine',
+    'Payroll Preparation',
+    'Automated Testing',
+    'Full-Stack Development',
+  ],
+  image: clockbaseImage,
 },
   {
   id: 'budgify',
